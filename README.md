@@ -75,6 +75,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0067-add-binary](https://github.com/Dev-Das-03/dev-leet/tree/main/0067-add-binary/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/Dev-Das-03/dev-leet/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/Dev-Das-03/dev-leet/tree/main/0171-excel-sheet-column-number/) | Easy |
+| [0344-reverse-string](https://github.com/Dev-Das-03/dev-leet/tree/main/0344-reverse-string/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dev-Das-03/dev-leet/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dev-Das-03/dev-leet/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Dev-Das-03/dev-leet/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
@@ -127,6 +128,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Dev-Das-03/dev-leet/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/Dev-Das-03/dev-leet/tree/main/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Dev-Das-03/dev-leet/tree/main/0088-merge-sorted-array/) | Easy |
+| [0344-reverse-string](https://github.com/Dev-Das-03/dev-leet/tree/main/0344-reverse-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Dev-Das-03/dev-leet/tree/main/0349-intersection-of-two-arrays/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
