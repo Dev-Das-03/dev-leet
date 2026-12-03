@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Dev-Das-03/dev-leet/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/Dev-Das-03/dev-leet/tree/main/2544-alternating-digit-sum/) | Easy |
+| [2651-calculate-delayed-arrival-time](https://github.com/Dev-Das-03/dev-leet/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
 | [3360-stone-removal-game](https://github.com/Dev-Das-03/dev-leet/tree/main/3360-stone-removal-game/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Dev-Das-03/dev-leet/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/Dev-Das-03/dev-leet/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
