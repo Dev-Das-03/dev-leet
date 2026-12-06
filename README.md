@@ -81,6 +81,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/Dev-Das-03/dev-leet/tree/main/0067-add-binary/) | Easy |
+| [0125-valid-palindrome](https://github.com/Dev-Das-03/dev-leet/tree/main/0125-valid-palindrome/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/Dev-Das-03/dev-leet/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/Dev-Das-03/dev-leet/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0344-reverse-string](https://github.com/Dev-Das-03/dev-leet/tree/main/0344-reverse-string/) | Easy |
@@ -143,6 +144,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Dev-Das-03/dev-leet/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/Dev-Das-03/dev-leet/tree/main/0027-remove-element/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Dev-Das-03/dev-leet/tree/main/0088-merge-sorted-array/) | Easy |
+| [0125-valid-palindrome](https://github.com/Dev-Das-03/dev-leet/tree/main/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/Dev-Das-03/dev-leet/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Dev-Das-03/dev-leet/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/Dev-Das-03/dev-leet/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
