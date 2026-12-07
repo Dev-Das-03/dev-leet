@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0367-valid-perfect-square](https://github.com/Dev-Das-03/dev-leet/tree/main/0367-valid-perfect-square/) | Easy |
 | [0412-fizz-buzz](https://github.com/Dev-Das-03/dev-leet/tree/main/0412-fizz-buzz/) | Easy |
 | [0441-arranging-coins](https://github.com/Dev-Das-03/dev-leet/tree/main/0441-arranging-coins/) | Easy |
+| [0504-base-7](https://github.com/Dev-Das-03/dev-leet/tree/main/0504-base-7/) | Easy |
 | [0509-fibonacci-number](https://github.com/Dev-Das-03/dev-leet/tree/main/0509-fibonacci-number/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Dev-Das-03/dev-leet/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
@@ -87,6 +88,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0344-reverse-string](https://github.com/Dev-Das-03/dev-leet/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/Dev-Das-03/dev-leet/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0412-fizz-buzz](https://github.com/Dev-Das-03/dev-leet/tree/main/0412-fizz-buzz/) | Easy |
+| [0504-base-7](https://github.com/Dev-Das-03/dev-leet/tree/main/0504-base-7/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dev-Das-03/dev-leet/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dev-Das-03/dev-leet/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Dev-Das-03/dev-leet/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
