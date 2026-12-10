@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0441-arranging-coins](https://github.com/Dev-Das-03/dev-leet/tree/main/0441-arranging-coins/) | Easy |
 | [0504-base-7](https://github.com/Dev-Das-03/dev-leet/tree/main/0504-base-7/) | Easy |
 | [0509-fibonacci-number](https://github.com/Dev-Das-03/dev-leet/tree/main/0509-fibonacci-number/) | Easy |
+| [0728-self-dividing-numbers](https://github.com/Dev-Das-03/dev-leet/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Dev-Das-03/dev-leet/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
