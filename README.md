@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0728-self-dividing-numbers](https://github.com/Dev-Das-03/dev-leet/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Dev-Das-03/dev-leet/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/Dev-Das-03/dev-leet/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2544-alternating-digit-sum](https://github.com/Dev-Das-03/dev-leet/tree/main/2544-alternating-digit-sum/) | Easy |
 | [2651-calculate-delayed-arrival-time](https://github.com/Dev-Das-03/dev-leet/tree/main/2651-calculate-delayed-arrival-time/) | Easy |
