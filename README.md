@@ -76,6 +76,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0169-majority-element](https://github.com/Dev-Das-03/dev-leet/tree/main/0169-majority-element/) | Easy |
 | [0268-missing-number](https://github.com/Dev-Das-03/dev-leet/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Dev-Das-03/dev-leet/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Dev-Das-03/dev-leet/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -94,6 +95,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0504-base-7](https://github.com/Dev-Das-03/dev-leet/tree/main/0504-base-7/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dev-Das-03/dev-leet/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dev-Das-03/dev-leet/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Dev-Das-03/dev-leet/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Dev-Das-03/dev-leet/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2942-find-words-containing-character](https://github.com/Dev-Das-03/dev-leet/tree/main/2942-find-words-containing-character/) | Easy |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/Dev-Das-03/dev-leet/tree/main/3274-check-if-two-chessboard-squares-have-the-same-color/) | Easy |
@@ -192,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Dev-Das-03/dev-leet/tree/main/0169-majority-element/) | Easy |
+| [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Dev-Das-03/dev-leet/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
