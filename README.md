@@ -94,6 +94,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0171-excel-sheet-column-number](https://github.com/Dev-Das-03/dev-leet/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0344-reverse-string](https://github.com/Dev-Das-03/dev-leet/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/Dev-Das-03/dev-leet/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
+| [0392-is-subsequence](https://github.com/Dev-Das-03/dev-leet/tree/main/0392-is-subsequence/) | Easy |
 | [0412-fizz-buzz](https://github.com/Dev-Das-03/dev-leet/tree/main/0412-fizz-buzz/) | Easy |
 | [0504-base-7](https://github.com/Dev-Das-03/dev-leet/tree/main/0504-base-7/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dev-Das-03/dev-leet/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
@@ -162,6 +163,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0344-reverse-string](https://github.com/Dev-Das-03/dev-leet/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/Dev-Das-03/dev-leet/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Dev-Das-03/dev-leet/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0392-is-subsequence](https://github.com/Dev-Das-03/dev-leet/tree/main/0392-is-subsequence/) | Easy |
 | [2460-apply-operations-to-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/2460-apply-operations-to-an-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -214,6 +216,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/Dev-Das-03/dev-leet/tree/main/0070-climbing-stairs/) | Easy |
 | [0338-counting-bits](https://github.com/Dev-Das-03/dev-leet/tree/main/0338-counting-bits/) | Easy |
+| [0392-is-subsequence](https://github.com/Dev-Das-03/dev-leet/tree/main/0392-is-subsequence/) | Easy |
 | [0509-fibonacci-number](https://github.com/Dev-Das-03/dev-leet/tree/main/0509-fibonacci-number/) | Easy |
 ## Memoization
 | Problem Name | Difficulty |
