@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0504-base-7](https://github.com/Dev-Das-03/dev-leet/tree/main/0504-base-7/) | Easy |
 | [0509-fibonacci-number](https://github.com/Dev-Das-03/dev-leet/tree/main/0509-fibonacci-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/Dev-Das-03/dev-leet/tree/main/0728-self-dividing-numbers/) | Easy |
+| [1154-day-of-the-year](https://github.com/Dev-Das-03/dev-leet/tree/main/1154-day-of-the-year/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/Dev-Das-03/dev-leet/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Dev-Das-03/dev-leet/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
@@ -98,6 +99,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0392-is-subsequence](https://github.com/Dev-Das-03/dev-leet/tree/main/0392-is-subsequence/) | Easy |
 | [0412-fizz-buzz](https://github.com/Dev-Das-03/dev-leet/tree/main/0412-fizz-buzz/) | Easy |
 | [0504-base-7](https://github.com/Dev-Das-03/dev-leet/tree/main/0504-base-7/) | Easy |
+| [1154-day-of-the-year](https://github.com/Dev-Das-03/dev-leet/tree/main/1154-day-of-the-year/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dev-Das-03/dev-leet/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dev-Das-03/dev-leet/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Dev-Das-03/dev-leet/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
