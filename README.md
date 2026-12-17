@@ -64,6 +64,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2460-apply-operations-to-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
+| [2678-number-of-senior-citizens](https://github.com/Dev-Das-03/dev-leet/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2733-neither-minimum-nor-maximum](https://github.com/Dev-Das-03/dev-leet/tree/main/2733-neither-minimum-nor-maximum/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Dev-Das-03/dev-leet/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Dev-Das-03/dev-leet/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
@@ -106,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1844-replace-all-digits-with-characters](https://github.com/Dev-Das-03/dev-leet/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dev-Das-03/dev-leet/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Dev-Das-03/dev-leet/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
+| [2678-number-of-senior-citizens](https://github.com/Dev-Das-03/dev-leet/tree/main/2678-number-of-senior-citizens/) | Easy |
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Dev-Das-03/dev-leet/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2942-find-words-containing-character](https://github.com/Dev-Das-03/dev-leet/tree/main/2942-find-words-containing-character/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/Dev-Das-03/dev-leet/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
