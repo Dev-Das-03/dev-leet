@@ -1,13 +1,8 @@
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
-        s,t = list(s),list(t)
-        i = 0
         if len(s) != len(t):
             return False
-        while i < len(s):
-            if s[i] not in t:
+        for i in s:
+            if s.count(i) != t.count(i):
                 return False
-            else:
-                t.remove(s[i])
-                s.pop(i)
         return True
