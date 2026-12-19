@@ -61,6 +61,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0896-monotonic-array](https://github.com/Dev-Das-03/dev-leet/tree/main/0896-monotonic-array/) | Easy |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Dev-Das-03/dev-leet/tree/main/1351-count-negative-numbers-in-a-sorted-matrix/) | Easy |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/1822-sign-of-the-product-of-an-array/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dev-Das-03/dev-leet/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2460-apply-operations-to-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/2460-apply-operations-to-an-array/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
@@ -107,6 +108,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1154-day-of-the-year](https://github.com/Dev-Das-03/dev-leet/tree/main/1154-day-of-the-year/) | Easy |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Dev-Das-03/dev-leet/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/Dev-Das-03/dev-leet/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dev-Das-03/dev-leet/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dev-Das-03/dev-leet/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2283-check-if-number-has-equal-digit-count-and-digit-value](https://github.com/Dev-Das-03/dev-leet/tree/main/2283-check-if-number-has-equal-digit-count-and-digit-value/) | Easy |
 | [2678-number-of-senior-citizens](https://github.com/Dev-Das-03/dev-leet/tree/main/2678-number-of-senior-citizens/) | Easy |
@@ -180,6 +182,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0345-reverse-vowels-of-a-string](https://github.com/Dev-Das-03/dev-leet/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Dev-Das-03/dev-leet/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0392-is-subsequence](https://github.com/Dev-Das-03/dev-leet/tree/main/0392-is-subsequence/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Dev-Das-03/dev-leet/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2460-apply-operations-to-an-array](https://github.com/Dev-Das-03/dev-leet/tree/main/2460-apply-operations-to-an-array/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
